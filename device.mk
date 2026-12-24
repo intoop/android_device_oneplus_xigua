@@ -27,9 +27,6 @@ $(call soong_config_set_bool,qtidisplay,pxlw_hw_iris7,true)
 PRODUCT_SYSTEM_PROPERTIES += \
     sys.brightness.disable_gamma_conversion=true
 
-# Fingerprint
-TARGET_HAS_UDFPS := true
-
 # IR
 $(call inherit-product, vendor/oneplus/ir/config.mk)
 
